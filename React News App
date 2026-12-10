@@ -1,0 +1,14 @@
+# 📰 Newspaper - React News App
+
+A responsive and dynamic news web application built with **React.js** and **Vite** that fetches real-time news articles from a REST API.
+
+## ✨ Features
+- **Category Filtering:** Browse news across multiple categories like Crime, Sports, Lifestyle, World, Weather, and Science.
+- **Language Support:** Switch between different languages (e.g., Hindi, English, etc.).
+- **Search Functionality:** Quickly search for specific news topics or keywords.
+- **Responsive Design:** Clean card-based UI with direct links to read full articles.
+
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Vite, HTML5, CSS3 / Bootstrap
+- **Routing:** React Router DOM
+- **API:** News REST API
