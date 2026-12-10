@@ -15,4 +15,4 @@ A responsive and dynamic news web application built with **React.js** and **Vite
 
 
 <img width="938" height="229" alt="Screenshot 2026-12-10 200117" src="https://github.com/user-attachments/assets/011ead16-102b-4df3-80f1-0cf88cba517f" />
-<img width="1905" height="1724" alt="Screenshot 2026-12-08 191853" src="https://github.com/user-attachments/assets/6f3ec592-1219-4e3c-90dd-1689bc76b92b" />
+
